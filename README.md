@@ -16,7 +16,7 @@
 
 ![](https://github-readme-stats.vercel.app/api?username=mattilaine&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true)<br/>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=mattilaine&theme=tokyonight&hide_border=true)<br/>
+![My GitHub streak](https://github-stats-card-delta.vercel.app/api/streak?username=mattilaine&theme=tokyonight)<br/>
 
 ### 🏆
 
