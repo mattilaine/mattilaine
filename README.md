@@ -14,7 +14,7 @@
 
 [![Typing SVG](<https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&repeat=false&random=false&width=435&lines=Hi there! 👋 I'm @mattilaine; This is my personal GitHub profile; Great to have you here!>)](https://git.io/typing-svg)
 
-![My GitHub stats](https://github-stats-card-delta.vercel.app/api/card?username=mattilaine&theme=tokyonight&count_private=true)<br/>
+![My GitHub stats](https://github-stats-card-delta.vercel.app/api/card?username=mattilaine&theme=tokyonight&count_private=true&hide=yearsOnGitHub,currentStreak,longestStreak)<br/>
 
 ![My GitHub streak](https://github-stats-card-delta.vercel.app/api/streak?username=mattilaine&theme=tokyonight)<br/>
 
