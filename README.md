@@ -18,10 +18,6 @@
 
 ![My GitHub streak](https://github-stats-card-delta.vercel.app/api/streak?username=mattilaine&theme=tokyonight)<br/>
 
-### 🏆
-
-![](https://github-trophies.vercel.app/?username=mattilaine&theme=tokyonight&no-frame=true&no-bg=true)  
-
 ---
 </h1>
 
