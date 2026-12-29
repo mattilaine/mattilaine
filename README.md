@@ -14,19 +14,14 @@
 
 [![Typing SVG](<https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&repeat=false&random=false&width=435&lines=Hi there! 👋 I'm @mattilaine; This is my personal GitHub profile; Great to have you here!>)](https://git.io/typing-svg)
 
-![](https://github-readme-stats.vercel.app/api?username=mattilaine&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![My GitHub stats](https://github-stats-card-delta.vercel.app/api/card?username=mattilaine&theme=tokyonight&count_private=true&hide=yearsOnGitHub,currentStreak,longestStreak)<br/>
 
 ![My GitHub streak](https://github-stats-card-delta.vercel.app/api/streak?username=mattilaine&theme=tokyonight)<br/>
 
-### 🏆
-
-![](https://github-trophies.vercel.app/?username=mattilaine&theme=tokyonight&no-frame=true&no-bg=true)  
-
----
 </h1>
 
 ### 👀
 
 ![](https://komarev.com/ghpvc/?username=mattilaine&color=blue)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=5000&pause=500&random=false&width=535&lines=Espresso☕️+-%3E+Code💻+-%3E+...repeat🔁)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=5000&pause=500&random=false&width=535&lines=Espresso☕️+-%3E+Build💻+-%3E+...repeat🔁)](https://git.io/typing-svg)
