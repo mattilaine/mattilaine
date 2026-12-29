@@ -18,7 +18,6 @@
 
 ![My GitHub streak](https://github-stats-card-delta.vercel.app/api/streak?username=mattilaine&theme=tokyonight)<br/>
 
----
 </h1>
 
 ### 👀
