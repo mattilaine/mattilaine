@@ -25,4 +25,4 @@
 
 ![](https://komarev.com/ghpvc/?username=mattilaine&color=blue)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=5000&pause=500&random=false&width=535&lines=Espresso☕️+-%3E+Code💻+-%3E+...repeat🔁)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=5000&pause=500&random=false&width=535&lines=Espresso☕️+-%3E+Build💻+-%3E+...repeat🔁)](https://git.io/typing-svg)
